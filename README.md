@@ -6,12 +6,15 @@ Ejercicio 0013 del curso "¿Cómo funciona...?", nivel Inicial, track E-commerce
 
 ## Qué vas a construir
 
-Un prototipo chiquito de Mercado Libre en `localhost:3000`, con un botón para
+Un mini marketplace en `localhost:3000`, con publicaciones, búsqueda y stock.
+Tiene un botón para
 romperlo (doble click, tráfico, fallo o conflicto) y un panel en vivo para ver
 qué pasó.
 
 ## Conceptos que ejercitás
 
+- Publicaciones y búsqueda
+- Stock sin sobreventa
 - Idempotency-Key
 - Reservas con Redis
 - Transacciones
@@ -20,7 +23,7 @@ qué pasó.
 
 ## Stack
 
-Go, React, Postgres, Redis, Kafka, ClickHouse y Docker Compose.
+Go, React, Postgres, Redis, Elasticsearch, Kafka, ClickHouse y Docker Compose.
 
 ## Más
 
